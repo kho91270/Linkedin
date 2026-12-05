@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "status": "ERROR",
+  "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+  "raw_articles": [
+    {
+      "source": "Supply Chain Dive",
+      "title": "Shein faces $100M FTC settlement over supply chain, cotton-origin claims",
+      "link": "https://www.supplychaindive.com/news/shein-faces-100m-ftc-settlement-over-supply-chain-cotton-origin-claims/876225/",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/eZ8jYWGiQN_aMSSLk1OlNQNgRi4BT3jcJrqKpyMiiqw/g:nowe:0:20/c:1024:578/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTU0NjczMzkwLmpwZw==.webp\" /></div></figure><p>The agency alleged the e-commerce company deceptively marketed certain products as meeting responsible sourcing thresholds, among other violations.</p>",
+      "published": "2026-12-03T21:02:00",
+      "relevance_score": 6
+    },
+    {
+      "source": "Supply Chain Dive",
+      "title": "How B2B payments are evolving",
+      "link": "https://www.supplychaindive.com/news/how-b2b-payments-are-evolving/876420/",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/DCow0eW42v3OIo8MJPwNQLgwJmXD6l3iWOz9ztCWsUM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI4MDc3MzQ2X3B0Q2Z4aVcuanBn.webp\" /></div></figure><p>Technology catalysts, including ERP system integration, may finally help steer business-to-business payments to electronic rails, benefiting supplier-buyer transactions.</p>",
+      "published": "2026-12-04T15:24:00",
+      "relevance_score": 4
+    },
+    {
+      "source": "CPO Rising",
+      "title": "Procurement Metrics that Matter in 2026, Pt. 1: Savings Remains the CPO’s Top Priority",
+      "link": "https://cporising.com/2026/12/04/procurement-metrics-that-matter-in-2026-pt-1-savings-remains-the-cpos-top-priority/?utm_source=rss&utm_medium=rss&utm_campaign=procurement-metrics-that-matter-in-2026-pt-1-savings-remains-the-cpos-top-priority",
+      "summary": "<p>For more than 15 years, Ardent Partners has delivered trusted benchmark research examining procurement strategies, performance, priorities, and technology adoption. The latest report, Procurement Metrics That Matter in 2026, sponsored&#8230;</p>\n<p>The post <a href=\"https://cporising.com/2026/12/04/procurement-metrics-that-matter-in-2026-pt-1-savings-remains-the-cpos-top-priority/\">Procurement Metrics that Matter in 2026, Pt. 1: Savings Remains the CPO&#8217;s Top Priority</a> appeared first ",
+      "published": "2026-12-04T11:02:43",
+      "relevance_score": 4
+    }
+  ]
+}
