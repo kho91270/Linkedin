@@ -1,4 +1,15 @@
 {
   "date": "2026-12-07",
-  "status": "NO_NEWS"
+  "status": "ERROR",
+  "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+  "raw_articles": [
+    {
+      "source": "Supply Chain Dive",
+      "title": "Earlier Lunar New Year could squeeze supply chains in Q1",
+      "link": "https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/SfGQMK_KYOQBlo90IP7Ia9rAvyi2lP1rpMQUb_zJOeM/g:nowe:0:31/c:1024:578/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjIyMTg5NzQwLmpwZw==.webp\" /></div></figure><p>A compressed production and shipping timeline may drive shippers to compete for capacity before the Year of the Fire Goat, experts told Supply Chain Dive.</p>",
+      "published": "2026-12-07T14:29:00",
+      "relevance_score": 4
+    }
+  ]
 }
