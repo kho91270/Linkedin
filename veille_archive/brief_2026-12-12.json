@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-12",
+  "status": "ERROR",
+  "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+  "raw_articles": [
+    {
+      "source": "Supply Chain Dive",
+      "title": "Fed raises main rate by quarter point, seeking to curb rising inflation",
+      "link": "https://www.supplychaindive.com/news/fed-raises-main-rate-by-quarter-point-seeking-to-curb-rising-inflation/876936/",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/NhiANNQndGY5M2GHxgYGqLkfFOkQ0EXUgnZD1B7SVgA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjc3Njg5MTU1LmpwZw==.webp\" /></div></figure><p>Robust economic growth and labor market stability gave the central bank leeway to raise the federal funds rate for the second time in three months.</p>",
+      "published": "2026-12-10T15:29:00",
+      "relevance_score": 7
+    },
+    {
+      "source": "Supply Chain Dive",
+      "title": "How non-food CPGs are reworking supply chains to absorb rising costs",
+      "link": "https://www.supplychaindive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/876040/",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/UozY_eCADjsKzA2FWraV1dTbpaLQmsQZvf5UeJSidpc/g:nowe:194:0/c:2718:1535/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTk3ODM5MDkyLmpwZw==.webp\" /></div></figure><p>Companies such as Procter &amp; Gamble and Est&eacute;e Lauder are protecting margins with closer supplier ties, simpler packaging and fixed-price freight.</p>",
+      "published": "2026-12-10T18:58:00",
+      "relevance_score": 6
+    },
+    {
+      "source": "Supply Chain Dive",
+      "title": "PepsiCo puts food, beverage supply chain combination on ice",
+      "link": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/N50QGSnseZOQrXRvREJbolwO5PsAeNlvCAnT0edFWbI/g:nowe:0:92/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjE4Njc4OTc5LmpwZw==.webp\" /></div></figure><p>North America CEO Ram Krishnan said the complexity and resource strain of a unified distribution model pilot in Texas outweighed the benefits.</p>",
+      "published": "2026-12-10T21:30:00",
+      "relevance_score": 4
+    },
+    {
+      "source": "CPO Rising",
+      "title": "Procurement Metrics that Matter in 2026, Pt. 2: Competitive Sourcing Benchmark",
+      "link": "https://cporising.com/2026/12/11/procurement-metrics-that-matter-in-2026-pt-2-competitive-sourcing-benchmark/?utm_source=rss&utm_medium=rss&utm_campaign=procurement-metrics-that-matter-in-2026-pt-2-competitive-sourcing-benchmark",
+      "summary": "<p>For more than 15 years, Ardent Partners has delivered trusted benchmark research examining procurement strategies, performance, priorities, and technology adoption. The latest report, Procurement Metrics That Matter in 2026, sponsored&#8230;</p>\n<p>The post <a href=\"https://cporising.com/2026/12/11/procurement-metrics-that-matter-in-2026-pt-2-competitive-sourcing-benchmark/\">Procurement Metrics that Matter in 2026, Pt. 2: Competitive Sourcing Benchmark</a> appeared first on <a href=\"https://c",
+      "published": "2026-12-11T11:02:36",
+      "relevance_score": 4
+    }
+  ]
+}
