@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-16",
+  "status": "ERROR",
+  "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+  "raw_articles": [
+    {
+      "source": "CPO Rising",
+      "title": "Procurement’s Savings Leakage Problem: Why Negotiated Value Doesn’t Always Reach the Bottom Line",
+      "link": "https://cporising.com/2026/12/14/procurements-savings-leakage-problem-why-negotiated-value-doesnt-always-reach-the-bottom-line/?utm_source=rss&utm_medium=rss&utm_campaign=procurements-savings-leakage-problem-why-negotiated-value-doesnt-always-reach-the-bottom-line",
+      "summary": "<p>Procurement teams invest considerable time and resources negotiating savings, improving supplier relationships, and securing favorable commercial terms. Yet the value identified during strategic sourcing does not always translate into measurable&#8230;</p>\n<p>The post <a href=\"https://cporising.com/2026/12/14/procurements-savings-leakage-problem-why-negotiated-value-doesnt-always-reach-the-bottom-line/\">Procurement&#8217;s Savings Leakage Problem: Why Negotiated Value Doesn&#8217;t Always Rea",
+      "published": "2026-12-14T11:02:20",
+      "relevance_score": 8
+    },
+    {
+      "source": "Supply Chain Dive",
+      "title": "High visibility. Minimal disruption. New pilot shows promise for supply chains.",
+      "link": "https://www.supplychaindive.com/spons/high-visibility-minimal-disruption-new-pilot-shows-promise-for-supply-cha/876522/",
+      "summary": "<p>Could your RFID data be doing more? One pilot's results say yes.</p>",
+      "published": "2026-12-14T10:00:00",
+      "relevance_score": 6
+    },
+    {
+      "source": "Supply Chain Dive",
+      "title": "Toyota taps chief supply chain officer for North America",
+      "link": "https://www.supplychaindive.com/news/toyota-taps-chief-supply-chain-officer-for-north-america/877267/",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/qhOMSiSKmgs2rheCZeaGGrZqI8SHdqkYI50-X94xV58/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TY3JlZW5zaG90XzIwMjYtMTEtMDVfYXRfMS4yMS4xMVBNLnBuZw==.webp\" /></div></figure><p>Kevin Austin will also serve in the role of chief quality officer and SVP of supply chain when he takes the mantle from Chris Nielson in January.&nbsp;</p>",
+      "published": "2026-12-15T17:09:00",
+      "relevance_score": 4
+    },
+    {
+      "source": "Supply Chain Dive",
+      "title": "House passes bill to map critical supply chain risks",
+      "link": "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044/",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/DAzdM5U0RbmurXsIiWajrfadmeYPB5qVjDuOqI8KJJg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg0OTU5NTg5X0kwN1hOTjcuanBn.webp\" /></div></figure><p>The legislation would establish a working group to identify gaps and vulnerabilities in the networks of essential industries if signed by the president.</p>",
+      "published": "2026-12-14T12:18:00",
+      "relevance_score": 4
+    }
+  ]
+}
