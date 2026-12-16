@@ -4,20 +4,12 @@
   "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
   "raw_articles": [
     {
-      "source": "CPO Rising",
-      "title": "Procurement’s Savings Leakage Problem: Why Negotiated Value Doesn’t Always Reach the Bottom Line",
-      "link": "https://cporising.com/2026/12/14/procurements-savings-leakage-problem-why-negotiated-value-doesnt-always-reach-the-bottom-line/?utm_source=rss&utm_medium=rss&utm_campaign=procurements-savings-leakage-problem-why-negotiated-value-doesnt-always-reach-the-bottom-line",
-      "summary": "<p>Procurement teams invest considerable time and resources negotiating savings, improving supplier relationships, and securing favorable commercial terms. Yet the value identified during strategic sourcing does not always translate into measurable&#8230;</p>\n<p>The post <a href=\"https://cporising.com/2026/12/14/procurements-savings-leakage-problem-why-negotiated-value-doesnt-always-reach-the-bottom-line/\">Procurement&#8217;s Savings Leakage Problem: Why Negotiated Value Doesn&#8217;t Always Rea",
-      "published": "2026-12-14T11:02:20",
-      "relevance_score": 8
-    },
-    {
       "source": "Supply Chain Dive",
-      "title": "High visibility. Minimal disruption. New pilot shows promise for supply chains.",
-      "link": "https://www.supplychaindive.com/spons/high-visibility-minimal-disruption-new-pilot-shows-promise-for-supply-cha/876522/",
-      "summary": "<p>Could your RFID data be doing more? One pilot's results say yes.</p>",
-      "published": "2026-12-14T10:00:00",
-      "relevance_score": 6
+      "title": "FedEx’s peak season operations receive a helping hand from robots",
+      "link": "https://www.supplychaindive.com/news/fedexs-peak-season-operations-receive-a-helping-hand-from-robots/885927/",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/wlBlMfLPkQYxqS_kv19SpaVvW09u4pXl3Yssfi_Sn3I/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ibG9nLWZlZGV4LWhhZ2Vyc3Rvd24uanBn.webp\" /></div></figure><p>The carrier is looking to scale its trailer loading and unloading systems after the holiday shipping rush, an executive told Supply Chain Dive.</p>",
+      "published": "2026-12-16T15:27:00",
+      "relevance_score": 4
     },
     {
       "source": "Supply Chain Dive",
@@ -28,11 +20,11 @@
       "relevance_score": 4
     },
     {
-      "source": "Supply Chain Dive",
-      "title": "House passes bill to map critical supply chain risks",
-      "link": "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044/",
-      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/DAzdM5U0RbmurXsIiWajrfadmeYPB5qVjDuOqI8KJJg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTg0OTU5NTg5X0kwN1hOTjcuanBn.webp\" /></div></figure><p>The legislation would establish a working group to identify gaps and vulnerabilities in the networks of essential industries if signed by the president.</p>",
-      "published": "2026-12-14T12:18:00",
+      "source": "CPO Rising",
+      "title": "Best Of 2026: The Seat Is Dead: How AI Is Rewriting Software Economics",
+      "link": "https://cporising.com/2026/12/16/best-of-2026-the-seat-is-dead-how-ai-is-rewriting-software-economics/?utm_source=rss&utm_medium=rss&utm_campaign=best-of-2026-the-seat-is-dead-how-ai-is-rewriting-software-economics",
+      "summary": "<p>Editor’s Note: Over the next few weeks on CPO Rising, we’ll publish some “best of” 2026 articles as we reflect on last year and tackle 2027. AI is not just&#8230;</p>\n<p>The post <a href=\"https://cporising.com/2026/12/16/best-of-2026-the-seat-is-dead-how-ai-is-rewriting-software-economics/\">Best Of 2026: The Seat Is Dead: How AI Is Rewriting Software Economics</a> appeared first on <a href=\"https://cporising.com\">CPO RISING - THE SITE FOR CHIEF PROCUREMENT OFFICERS &amp; LEADERS IN SUPPLY MAN",
+      "published": "2026-12-16T11:02:03",
       "relevance_score": 4
     }
   ]
