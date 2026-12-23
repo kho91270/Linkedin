@@ -4,14 +4,6 @@
   "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
   "raw_articles": [
     {
-      "source": "CPO Rising",
-      "title": "Agentic AI Could Change How Procurement Identifies and Prevents Savings Leakage",
-      "link": "https://cporising.com/2026/12/21/agentic-ai-could-change-how-procurement-identifies-and-prevents-savings-leakage/?utm_source=rss&utm_medium=rss&utm_campaign=agentic-ai-could-change-how-procurement-identifies-and-prevents-savings-leakage",
-      "summary": "<p>Procurement has spent decades negotiating better prices, improving supplier relationships, and securing commercial terms that deliver measurable business value. Yet ensuring that those agreements are followed across thousands of suppliers&#8230;</p>\n<p>The post <a href=\"https://cporising.com/2026/12/21/agentic-ai-could-change-how-procurement-identifies-and-prevents-savings-leakage/\">Agentic AI Could Change How Procurement Identifies and Prevents Savings Leakage</a> appeared first on <a href=\"",
-      "published": "2026-12-21T11:02:09",
-      "relevance_score": 6
-    },
-    {
       "source": "Supply Chain Dive",
       "title": "Perry Ellis revamps sourcing compliance, risk management through AI",
       "link": "https://www.supplychaindive.com/news/perry-ellis-revamps-sourcing-compliance-risk-management-through-ai/877268/",
@@ -33,6 +25,14 @@
       "link": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
       "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/t40JXdLhJ_7gJOe3w8Cy7CZ31kNfN6G1TdxBadE_m-o/g:nowe:170:131/c:2953:1668/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9VTkZJX3RyYWN0b3ItdHJhaWxlci5qcGc=.webp\" /></div></figure><p>The grocery distributor has also finished implementing a warehouse management system at 11 facilities, President and COO Giorgio &ldquo;Matteo&rdquo; Tarditi said.</p>",
       "published": "2026-12-21T15:15:31",
+      "relevance_score": 4
+    },
+    {
+      "source": "CPO Rising",
+      "title": "Best Of 2026: The Future of Spend Management: Connecting Procurement and AP Through End-to-End Orchestration",
+      "link": "https://cporising.com/2026/12/23/best-of-2026-the-future-of-spend-management-connecting-procurement-and-ap-through-end-to-end-orchestration/?utm_source=rss&utm_medium=rss&utm_campaign=best-of-2026-the-future-of-spend-management-connecting-procurement-and-ap-through-end-to-end-orchestration",
+      "summary": "<p>Editor’s Note: Over the next few weeks on CPO Rising, we’ll publish some “best of” 2026 articles as we reflect on last year and tackle 2027. The evolution of procurement&#8230;</p>\n<p>The post <a href=\"https://cporising.com/2026/12/23/best-of-2026-the-future-of-spend-management-connecting-procurement-and-ap-through-end-to-end-orchestration/\">Best Of 2026: The Future of Spend Management: Connecting Procurement and AP Through End-to-End Orchestration</a> appeared first on <a href=\"https://cpori",
+      "published": "2026-12-23T11:02:56",
       "relevance_score": 4
     }
   ]
