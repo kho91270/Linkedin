@@ -1,15 +1,4 @@
 {
   "date": "2026-12-25",
-  "status": "ERROR",
-  "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-  "raw_articles": [
-    {
-      "source": "Supply Chain Dive",
-      "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
-      "link": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
-      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/153z9TEwNjUPwiM-idB3jCKjsBtVgdGcpFs1dRoqal0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjkwMzQ1MDUwLmpwZw==.webp\" /></div></figure><p>Fuel volatility, changes to U.S. trade policy and inventory management tactics were among the topics dominating headlines this year.</p>",
-      "published": "2026-12-23T18:56:00",
-      "relevance_score": 6
-    }
-  ]
+  "status": "NO_NEWS"
 }
