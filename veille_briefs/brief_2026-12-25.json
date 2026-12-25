@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-25",
+  "status": "ERROR",
+  "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+  "raw_articles": [
+    {
+      "source": "Supply Chain Dive",
+      "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
+      "link": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/153z9TEwNjUPwiM-idB3jCKjsBtVgdGcpFs1dRoqal0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjkwMzQ1MDUwLmpwZw==.webp\" /></div></figure><p>Fuel volatility, changes to U.S. trade policy and inventory management tactics were among the topics dominating headlines this year.</p>",
+      "published": "2026-12-23T18:56:00",
+      "relevance_score": 6
+    },
+    {
+      "source": "CPO Rising",
+      "title": "Best Of 2026: The Future of Spend Management: Connecting Procurement and AP Through End-to-End Orchestration",
+      "link": "https://cporising.com/2026/12/23/best-of-2026-the-future-of-spend-management-connecting-procurement-and-ap-through-end-to-end-orchestration/?utm_source=rss&utm_medium=rss&utm_campaign=best-of-2026-the-future-of-spend-management-connecting-procurement-and-ap-through-end-to-end-orchestration",
+      "summary": "<p>Editor’s Note: Over the next few weeks on CPO Rising, we’ll publish some “best of” 2026 articles as we reflect on last year and tackle 2027. The evolution of procurement&#8230;</p>\n<p>The post <a href=\"https://cporising.com/2026/12/23/best-of-2026-the-future-of-spend-management-connecting-procurement-and-ap-through-end-to-end-orchestration/\">Best Of 2026: The Future of Spend Management: Connecting Procurement and AP Through End-to-End Orchestration</a> appeared first on <a href=\"https://cpori",
+      "published": "2026-12-23T11:02:56",
+      "relevance_score": 4
+    }
+  ]
+}
