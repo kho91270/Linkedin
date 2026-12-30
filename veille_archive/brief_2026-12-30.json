@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-30",
+  "status": "ERROR",
+  "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
+  "raw_articles": [
+    {
+      "source": "CPO Rising",
+      "title": "From Contract to Cash: Closing the Gap Between Negotiated Savings and Realized Value",
+      "link": "https://cporising.com/2026/12/28/from-contract-to-cash-closing-the-gap-between-negotiated-savings-and-realized-value/?utm_source=rss&utm_medium=rss&utm_campaign=from-contract-to-cash-closing-the-gap-between-negotiated-savings-and-realized-value",
+      "summary": "<p>A successful sourcing initiative does not end when a contract is signed. Procurement teams may negotiate lower prices, favorable payment terms, volume rebates, discounts, and protections against inflation or currency&#8230;</p>\n<p>The post <a href=\"https://cporising.com/2026/12/28/from-contract-to-cash-closing-the-gap-between-negotiated-savings-and-realized-value/\">From Contract to Cash: Closing the Gap Between Negotiated Savings and Realized Value</a> appeared first on <a href=\"https://cpori",
+      "published": "2026-12-28T11:02:28",
+      "relevance_score": 6
+    }
+  ]
+}
