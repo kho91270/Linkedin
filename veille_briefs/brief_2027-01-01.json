@@ -1,15 +1,4 @@
 {
   "date": "2027-01-01",
-  "status": "ERROR",
-  "error": "Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}",
-  "raw_articles": [
-    {
-      "source": "CPO Rising",
-      "title": "Best Of 2026: AI as a Defining Force in Procurement Evolution",
-      "link": "https://cporising.com/2026/12/30/best-of-2026-ai-as-a-defining-force-in-procurement-evolution/?utm_source=rss&utm_medium=rss&utm_campaign=best-of-2026-ai-as-a-defining-force-in-procurement-evolution",
-      "summary": "<p>Editor’s Note: Over the next few weeks on CPO Rising, we’ll publish some “best of” 2026 articles as we reflect on last year and tackle 2027. Procurement is entering a&#8230;</p>\n<p>The post <a href=\"https://cporising.com/2026/12/30/best-of-2026-ai-as-a-defining-force-in-procurement-evolution/\">Best Of 2026: AI as a Defining Force in Procurement Evolution</a> appeared first on <a href=\"https://cporising.com\">CPO RISING - THE SITE FOR CHIEF PROCUREMENT OFFICERS &amp; LEADERS IN SUPPLY MANAGEMEN",
-      "published": "2026-12-30T11:02:59",
-      "relevance_score": 4
-    }
-  ]
+  "status": "NO_NEWS"
 }
